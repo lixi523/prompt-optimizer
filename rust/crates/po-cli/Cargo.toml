@@ -1,0 +1,12 @@
+[package]
+name = "po-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "po-cli"
+path = "src/main.rs"
